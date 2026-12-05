@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {builtinModules} from 'node:module';
+import {build} from 'esbuild';
+const here=path.dirname(fileURLToPath(import.meta.url)),root=path.resolve(here,'../..'),out=path.join(root,'.build/ar-qa');
+await fs.cp(path.join(root,'android/build/assets'),out,{recursive:true});
+await fs.cp(path.join(root,'dist/ar/cards'),path.join(out,'ar/cards'),{recursive:true});
+await build({entryPoints:[path.join(here,'qa-camera.js')],outfile:path.join(out,'ar/mobile.bundle.js'),bundle:true,format:'esm',minify:true,target:'es2022',external:builtinModules,define:{'process.env.NODE_ENV':'"production"'}});
+const html=await fs.readFile(path.join(out,'ar/index.html'),'utf8');
+await fs.writeFile(path.join(out,'ar/index.html'),html.replace('defer src="mobile.bundle.js"','type="module" src="mobile.bundle.js"'));
+console.log('Development fixture ready: .build/ar-qa/ar/index.html');

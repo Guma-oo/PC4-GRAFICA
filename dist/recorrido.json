@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "title": "FC Explorer: Recorrido Virtual de la Facultad de Ciencias",
+  "initial": "jardines",
+  "mapNotice": "Esquema de conexiones documentadas; posiciones gráficas sin escala ni orientación geográfica. Seleccionar un punto realiza un salto de vista.",
+  "mascot": {
+    "name": "Quark",
+    "image": "assets/quark.svg"
+  },
+  "scenes": [
+    {
+      "id": "jardines",
+      "title": "Jardines de Ciencias",
+      "category": "Exteriores",
+      "image": "media/r30-0.25.jpg",
+      "source": {
+        "file": "fachada.mp4",
+        "time": 0.25
+      },
+      "description": "Un sendero entre jardines. Sigue la flecha para ver el giro hacia la fachada, tal como fue grabado.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        80,
+        50
+      ]
+    },
+    {
+      "id": "fachada",
+      "title": "Fachada de Ciencias",
+      "category": "Exteriores",
+      "image": "media/r29.webp",
+      "source": {
+        "file": "fachada.jpg",
+        "time": null
+      },
+      "description": "El nombre Facultad de Ciencias se lee sobre las ventanas. Explora las vistas del acceso en la galería.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r25.webp",
+          "caption": "fachada (2).jpg"
+        },
+        {
+          "image": "media/r28.webp",
+          "caption": "fachada (5).jpg"
+        }
+      ],
+      "map": [
+        275,
+        50
+      ]
+    },
+    {
+      "id": "acceso",
+      "title": "Acceso exterior",
+      "category": "Exteriores",
+      "image": "media/r25.webp",
+      "source": {
+        "file": "fachada (2).jpg",
+        "time": null
+      },
+      "description": "Escalones y barandas en el acceso. La conexión exacta con el vestíbulo está pendiente de confirmación.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        470,
+        50
+      ]
+    },
+    {
+      "id": "vestibulo",
+      "title": "Vestíbulo de Ciencias",
+      "category": "Accesos",
+      "image": "media/r26.webp",
+      "source": {
+        "file": "fachada (3).jpg",
+        "time": null
+      },
+      "description": "El escudo y el nombre de la facultad reciben a quienes llegan. Vista independiente; conexión física con otros puntos pendiente.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        665,
+        50
+      ]
+    },
+    {
+      "id": "entrada",
+      "title": "Pasillo de entrada",
+      "category": "Accesos",
+      "image": "media/r17-3.jpg",
+      "source": {
+        "file": "entradafacultad.mp4",
+        "time": 3
+      },
+      "description": "Desde este pasillo puedes ver la escalera tras la reja, siguiendo un tramo real de la grabación.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        80,
+        130
+      ]
+    },
+    {
+      "id": "escalera",
+      "title": "Escalera tras la reja",
+      "category": "Accesos",
+      "image": "media/r17-11.99.jpg",
+      "source": {
+        "file": "entradafacultad.mp4",
+        "time": 11.99
+      },
+      "description": "Se observa una escalera con mensajes en los peldaños. Este clip no muestra su ascenso.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        275,
+        130
+      ]
+    },
+    {
+      "id": "subida",
+      "title": "Inicio de la subida",
+      "category": "Pasillos",
+      "image": "media/r18-0.25.jpg",
+      "source": {
+        "file": "EscalerasPiso2Der.mp4",
+        "time": 0.25
+      },
+      "description": "El siguiente tramo sube por una escalera hacia un corredor exterior. El número de piso está por confirmar.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        470,
+        130
+      ]
+    },
+    {
+      "id": "terraza",
+      "title": "Corredor elevado",
+      "category": "Pasillos",
+      "image": "media/r18-38.95.jpg",
+      "source": {
+        "file": "EscalerasPiso2Der.mp4",
+        "time": 38.95
+      },
+      "description": "Un corredor abierto con parapetos y paredes de ladrillo. El nombre del archivo sugiere segundo piso; falta corroborarlo.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r34.webp",
+          "caption": "PasilloPiso2.jpg"
+        }
+      ],
+      "map": [
+        665,
+        130
+      ]
+    },
+    {
+      "id": "ala-exterior",
+      "title": "Acceso al ala interior",
+      "category": "Pasillos",
+      "image": "media/r08-8.28.jpg",
+      "source": {
+        "file": "3erpisoPasilloDer.mp4",
+        "time": 8.28
+      },
+      "description": "El recorrido avanza por el corredor elevado y entra por la puerta del fondo. La orientación derecha y el piso están por confirmar.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        80,
+        210
+      ]
+    },
+    {
+      "id": "ala-interior",
+      "title": "Corredor de ladrillo",
+      "category": "Pasillos",
+      "image": "media/r08-33.12.jpg",
+      "source": {
+        "file": "3erpisoPasilloDer.mp4",
+        "time": 33.12
+      },
+      "description": "Corredor interior con vitrinas y puertas. Todavía no se ha confirmado su unión con el corredor de Sala 3.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        275,
+        210
+      ]
+    },
+    {
+      "id": "computo-pasillo",
+      "title": "Pasillo de salas",
+      "category": "Cómputo",
+      "image": "media/r09-13.03.jpg",
+      "source": {
+        "file": "3erpisoPasilloIzq.mp4",
+        "time": 13.03
+      },
+      "description": "Este video permite seguir un corredor continuo hasta Fotometría y la Sala 3. También se observa el baño de profesores R2-306.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        80,
+        290
+      ]
+    },
+    {
+      "id": "fotometria",
+      "title": "Fotometría · R2-308",
+      "category": "Laboratorios",
+      "image": "media/r09-39.09.jpg",
+      "source": {
+        "file": "3erpisoPasilloIzq.mp4",
+        "time": 39.09
+      },
+      "description": "El rótulo FOTOMETRÍA y el código R2-308 se leen en la puerta. Su interior no aparece en la grabación.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        275,
+        290
+      ]
+    },
+    {
+      "id": "sala3",
+      "title": "Sala 3 · R2-328",
+      "category": "Cómputo",
+      "image": "media/r09-71.36.jpg",
+      "source": {
+        "file": "3erpisoPasilloIzq.mp4",
+        "time": 71.36
+      },
+      "description": "Sala con computadoras y mesas. La placa de la puerta confirma R2-328; puedes consultar el horario fotografiado.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r38.webp",
+          "caption": "Sala3.jpg"
+        },
+        {
+          "image": "media/r40.webp",
+          "caption": "Sala3horario.jpg"
+        }
+      ],
+      "map": [
+        470,
+        290
+      ]
+    },
+    {
+      "id": "sala2",
+      "title": "Sala 2",
+      "category": "Cómputo",
+      "image": "media/r35.webp",
+      "source": {
+        "file": "Sala2.jpg",
+        "time": null
+      },
+      "description": "Computadoras, pizarra y proyector. La puerta fotografiada confirma Sala 2. Su conexión con otras salas está pendiente.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r36.webp",
+          "caption": "Sala2Exterior.jpg"
+        },
+        {
+          "image": "media/r37.webp",
+          "caption": "Sala2Puerta.jpg"
+        }
+      ],
+      "map": [
+        665,
+        290
+      ]
+    },
+    {
+      "id": "sala5",
+      "title": "Sala 5",
+      "category": "Cómputo",
+      "image": "media/r41.webp",
+      "source": {
+        "file": "Sala5 (2).jpg",
+        "time": null
+      },
+      "description": "Acceso a una sala de cómputo con horario visible. El código de ambiente está parcialmente recortado.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r42.webp",
+          "caption": "Sala5.jpg"
+        }
+      ],
+      "map": [
+        80,
+        370
+      ]
+    },
+    {
+      "id": "estadistica",
+      "title": "Estadística · R1-220",
+      "category": "Ambientes",
+      "image": "media/r19.webp",
+      "source": {
+        "file": "Estadística (2).jpg",
+        "time": null
+      },
+      "description": "El rótulo Estadística y la placa R1-220 son legibles. No se dispone de una vista interior.",
+      "identification": "visible",
+      "gallery": [
+        {
+          "image": "media/r21.webp",
+          "caption": "Estadística (4).jpg"
+        }
+      ],
+      "map": [
+        275,
+        370
+      ]
+    },
+    {
+      "id": "astronomia",
+      "title": "Astronomía / banner ACECOM",
+      "category": "Ambientes",
+      "image": "media/r11.webp",
+      "source": {
+        "file": "acecom (3).jpg",
+        "time": null
+      },
+      "description": "La puerta dice Astronomía y contiene un banner de ACECOM. La relación institucional entre ambos debe confirmarse; no se asumen equivalentes.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        470,
+        370
+      ]
+    },
+    {
+      "id": "decanato",
+      "title": "Decanato y Secretaría",
+      "category": "Servicios",
+      "image": "media/r05.webp",
+      "source": {
+        "file": "20261130_151454.jpg",
+        "time": null
+      },
+      "description": "Vitrina con ambos nombres. Los documentos no permiten confirmar un horario de atención.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        665,
+        370
+      ]
+    },
+    {
+      "id": "departamentos",
+      "title": "Departamentos Académicos",
+      "category": "Servicios",
+      "image": "media/r14.webp",
+      "source": {
+        "file": "Baño2.jpg",
+        "time": null
+      },
+      "description": "Vitrina informativa junto a una puerta con pictograma sanitario. No se muestra el interior de ese servicio.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        665,
+        450
+      ]
+    },
+    {
+      "id": "sala-vidrio",
+      "title": "Sala acristalada",
+      "category": "Investigación",
+      "image": "media/r32-37.44.jpg",
+      "source": {
+        "file": "pabelloninvestigacion.mp4",
+        "time": 37.44
+      },
+      "description": "Puerta de vidrio y zona de espera. El nombre completo de la sala no se lee con certeza; queda pendiente.",
+      "identification": "pendiente",
+      "gallery": [],
+      "map": [
+        80,
+        450
+      ]
+    },
+    {
+      "id": "recepcion",
+      "title": "Vestíbulo moderno",
+      "category": "Investigación",
+      "image": "media/r15-0.25.jpg",
+      "source": {
+        "file": "biblioteca.mp4",
+        "time": 0.25
+      },
+      "description": "Recepción, columnas y puertas de vidrio. Coincide visualmente con el final del recorrido del archivo pabelloninvestigacion; nombre oficial del edificio pendiente.",
+      "identification": "pendiente",
+      "gallery": [],
+      "map": [
+        275,
+        450
+      ]
+    },
+    {
+      "id": "lectura",
+      "title": "Sala de lectura",
+      "category": "Biblioteca",
+      "image": "media/r15-110.79.jpg",
+      "source": {
+        "file": "biblioteca.mp4",
+        "time": 110.79
+      },
+      "description": "Mesas de lectura al final de un recorrido por el patio y la escalera exterior. El archivo la identifica como biblioteca; falta corroborar el rótulo oficial.",
+      "identification": "pendiente",
+      "gallery": [],
+      "map": [
+        470,
+        450
+      ]
+    },
+    {
+      "id": "salida-labs",
+      "title": "Salida al exterior",
+      "category": "Pasillos",
+      "image": "media/r31-182.1.jpg",
+      "source": {
+        "file": "laboratorios.mp4",
+        "time": 182.1
+      },
+      "description": "Desde esta salida el video continúa por el exterior hasta una zona de comercio. No se identifican laboratorios interiores en esta toma.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        80,
+        530
+      ]
+    },
+    {
+      "id": "comercio",
+      "title": "Comercio junto al sendero",
+      "category": "Servicios",
+      "image": "media/r31-222.27.jpg",
+      "source": {
+        "file": "laboratorios.mp4",
+        "time": 222.27
+      },
+      "description": "Un comercio con toldo y cartel de menú. Su correspondencia con la cafetería fotografiada queda pendiente.",
+      "identification": "pendiente",
+      "gallery": [],
+      "map": [
+        275,
+        530
+      ]
+    },
+    {
+      "id": "cafeteria",
+      "title": "Cafetería",
+      "category": "Servicios",
+      "image": "media/r16.webp",
+      "source": {
+        "file": "Cafetería.jpg",
+        "time": null
+      },
+      "description": "Mesas rojas y mostrador bajo un toldo. No se ha identificado un horario de atención ni su conexión exacta con otros puntos.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        470,
+        530
+      ]
+    },
+    {
+      "id": "quiosco",
+      "title": "Quiosco exterior",
+      "category": "Servicios",
+      "image": "media/r44.webp",
+      "source": {
+        "file": "Wily2.jpg",
+        "time": null
+      },
+      "description": "Un pequeño comercio con vitrinas. El archivo lo llama Wily, pero ese nombre no es legible en la imagen.",
+      "identification": "pendiente",
+      "gallery": [],
+      "map": [
+        665,
+        530
+      ]
+    },
+    {
+      "id": "exterior",
+      "title": "Corredor junto al jardín",
+      "category": "Exteriores",
+      "image": "media/r24.webp",
+      "source": {
+        "file": "exterior.jpg",
+        "time": null
+      },
+      "description": "Un corredor cubierto junto a los jardines. Su ubicación dentro del conjunto todavía debe confirmarse.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        470,
+        210
+      ]
+    },
+    {
+      "id": "plano",
+      "title": "Plano del segundo piso",
+      "category": "Servicios",
+      "image": "media/r04.webp",
+      "source": {
+        "file": "20261130_151444.jpg",
+        "time": null
+      },
+      "description": "Fotografía de un plano real. Sirve de referencia documental; el minimapa de la aplicación es esquemático y no está a escala.",
+      "identification": "visible",
+      "gallery": [],
+      "map": [
+        665,
+        210
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "jardines",
+      "to": "fachada",
+      "status": "confirmada",
+      "video": "media/jardines--fachada.mp4",
+      "evidence": {
+        "file": "fachada.mp4",
+        "start": 0.25,
+        "end": 19.57
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "entrada",
+      "to": "escalera",
+      "status": "confirmada",
+      "video": "media/entrada--escalera.mp4",
+      "evidence": {
+        "file": "entradafacultad.mp4",
+        "start": 3,
+        "end": 11.99
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "subida",
+      "to": "terraza",
+      "status": "confirmada",
+      "video": "media/subida--terraza.mp4",
+      "evidence": {
+        "file": "EscalerasPiso2Der.mp4",
+        "start": 0.25,
+        "end": 38.95
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "ala-exterior",
+      "to": "ala-interior",
+      "status": "confirmada",
+      "video": "media/ala-exterior--ala-interior.mp4",
+      "evidence": {
+        "file": "3erpisoPasilloDer.mp4",
+        "start": 8.28,
+        "end": 33.12
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "computo-pasillo",
+      "to": "fotometria",
+      "status": "confirmada",
+      "video": "media/computo-pasillo--fotometria.mp4",
+      "evidence": {
+        "file": "3erpisoPasilloIzq.mp4",
+        "start": 13.03,
+        "end": 39.09
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "fotometria",
+      "to": "sala3",
+      "status": "confirmada",
+      "video": "media/fotometria--sala3.mp4",
+      "evidence": {
+        "file": "3erpisoPasilloIzq.mp4",
+        "start": 39.09,
+        "end": 71.36
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "sala-vidrio",
+      "to": "recepcion",
+      "status": "confirmada",
+      "video": "media/sala-vidrio--recepcion.mp4",
+      "evidence": {
+        "file": "pabelloninvestigacion.mp4",
+        "start": 37.44,
+        "end": 56.16
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "recepcion",
+      "to": "lectura",
+      "status": "confirmada",
+      "video": "media/recepcion--lectura.mp4",
+      "evidence": {
+        "file": "biblioteca.mp4",
+        "start": 0.25,
+        "end": 110.79
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    },
+    {
+      "from": "salida-labs",
+      "to": "comercio",
+      "status": "confirmada",
+      "video": "media/salida-labs--comercio.mp4",
+      "evidence": {
+        "file": "laboratorios.mp4",
+        "start": 182.1,
+        "end": 222.27
+      },
+      "hotspot": [
+        58,
+        50
+      ]
+    }
+  ],
+  "pendingConnections": [
+    {
+      "from": "fachada",
+      "to": "acceso",
+      "status": "pendiente",
+      "reason": "Mismo conjunto visual, sin registro continuo hasta la entrada."
+    },
+    {
+      "from": "acceso",
+      "to": "vestibulo",
+      "status": "pendiente",
+      "reason": "No se verificó continuidad entre fotografías."
+    },
+    {
+      "from": "escalera",
+      "to": "subida",
+      "status": "pendiente",
+      "reason": "Escaleras parecidas, identidad no demostrada."
+    },
+    {
+      "from": "terraza",
+      "to": "ala-exterior",
+      "status": "pendiente",
+      "reason": "Pisos y orientación sin corroboración."
+    },
+    {
+      "from": "ala-interior",
+      "to": "computo-pasillo",
+      "status": "pendiente",
+      "reason": "No se ha demostrado que sean el mismo corredor."
+    },
+    {
+      "from": "sala2",
+      "to": "sala3",
+      "status": "pendiente",
+      "reason": "Ambientes identificados, adyacencia no demostrada."
+    },
+    {
+      "from": "comercio",
+      "to": "cafeteria",
+      "status": "pendiente",
+      "reason": "Posible mismo comercio, confirmar fachada/interior."
+    }
+  ],
+  "guided": [
+    "jardines",
+    "fachada",
+    "entrada",
+    "escalera",
+    "subida",
+    "terraza",
+    "computo-pasillo",
+    "fotometria",
+    "sala3",
+    "sala2",
+    "sala5",
+    "estadistica",
+    "astronomia",
+    "decanato",
+    "sala-vidrio",
+    "recepcion",
+    "lectura",
+    "salida-labs",
+    "comercio",
+    "cafeteria",
+    "quiosco",
+    "plano"
+  ],
+  "directory": [
+    {
+      "scene": "jardines",
+      "title": "Jardines de Ciencias",
+      "text": "Un sendero entre jardines. Sigue la flecha para ver el giro hacia la fachada, tal como fue grabado.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "fachada",
+      "title": "Fachada de Ciencias",
+      "text": "El nombre Facultad de Ciencias se lee sobre las ventanas. Explora las vistas del acceso en la galería.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "acceso",
+      "title": "Acceso exterior",
+      "text": "Escalones y barandas en el acceso. La conexión exacta con el vestíbulo está pendiente de confirmación.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "vestibulo",
+      "title": "Vestíbulo de Ciencias",
+      "text": "El escudo y el nombre de la facultad reciben a quienes llegan. Vista independiente; conexión física con otros puntos pendiente.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "entrada",
+      "title": "Pasillo de entrada",
+      "text": "Desde este pasillo puedes ver la escalera tras la reja, siguiendo un tramo real de la grabación.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "escalera",
+      "title": "Escalera tras la reja",
+      "text": "Se observa una escalera con mensajes en los peldaños. Este clip no muestra su ascenso.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "subida",
+      "title": "Inicio de la subida",
+      "text": "El siguiente tramo sube por una escalera hacia un corredor exterior. El número de piso está por confirmar.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "terraza",
+      "title": "Corredor elevado",
+      "text": "Un corredor abierto con parapetos y paredes de ladrillo. El nombre del archivo sugiere segundo piso; falta corroborarlo.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "ala-exterior",
+      "title": "Acceso al ala interior",
+      "text": "El recorrido avanza por el corredor elevado y entra por la puerta del fondo. La orientación derecha y el piso están por confirmar.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "ala-interior",
+      "title": "Corredor de ladrillo",
+      "text": "Corredor interior con vitrinas y puertas. Todavía no se ha confirmado su unión con el corredor de Sala 3.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "computo-pasillo",
+      "title": "Pasillo de salas",
+      "text": "Este video permite seguir un corredor continuo hasta Fotometría y la Sala 3. También se observa el baño de profesores R2-306.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "fotometria",
+      "title": "Fotometría · R2-308",
+      "text": "El rótulo FOTOMETRÍA y el código R2-308 se leen en la puerta. Su interior no aparece en la grabación.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "sala3",
+      "title": "Sala 3 · R2-328",
+      "text": "Sala con computadoras y mesas. La placa de la puerta confirma R2-328; puedes consultar el horario fotografiado.",
+      "hours": "Horario de clases fotografiado: lunes a sábado, cuadrícula de 07:00 a 22:00. No implica atención continua. Período y vigencia pendientes de confirmación.",
+      "evidence": "media/r40.webp",
+      "examples": [
+        "Lunes 07:00–09:00 · CC211 A (T)",
+        "Lunes 09:00–10:00 · CC211 A (P)",
+        "Martes 07:00–10:00 · CC341 A (L)"
+      ]
+    },
+    {
+      "scene": "sala2",
+      "title": "Sala 2",
+      "text": "Computadoras, pizarra y proyector. La puerta fotografiada confirma Sala 2. Su conexión con otras salas está pendiente.",
+      "hours": "Horario de clases fotografiado: lunes a sábado, cuadrícula de 07:00 a 22:00. No implica atención continua. Período y vigencia pendientes de confirmación.",
+      "evidence": "media/r37.webp",
+      "examples": []
+    },
+    {
+      "scene": "sala5",
+      "title": "Sala 5",
+      "text": "Acceso a una sala de cómputo con horario visible. El código de ambiente está parcialmente recortado.",
+      "hours": "Horario de clases fotografiado: lunes a sábado, cuadrícula de 07:00 a 22:00. No implica atención continua. Período y vigencia pendientes de confirmación.",
+      "evidence": "media/r42.webp",
+      "examples": [
+        "Lunes 07:00–10:00 · CC232 A (T)",
+        "Lunes 10:00–13:00 · CC421 A (T)"
+      ]
+    },
+    {
+      "scene": "estadistica",
+      "title": "Estadística · R1-220",
+      "text": "El rótulo Estadística y la placa R1-220 son legibles. No se dispone de una vista interior.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "astronomia",
+      "title": "Astronomía / banner ACECOM",
+      "text": "La puerta dice Astronomía y contiene un banner de ACECOM. La relación institucional entre ambos debe confirmarse; no se asumen equivalentes.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "decanato",
+      "title": "Decanato y Secretaría",
+      "text": "Vitrina con ambos nombres. Los documentos no permiten confirmar un horario de atención.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "departamentos",
+      "title": "Departamentos Académicos",
+      "text": "Vitrina informativa junto a una puerta con pictograma sanitario. No se muestra el interior de ese servicio.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "sala-vidrio",
+      "title": "Sala acristalada",
+      "text": "Puerta de vidrio y zona de espera. El nombre completo de la sala no se lee con certeza; queda pendiente.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "recepcion",
+      "title": "Vestíbulo moderno",
+      "text": "Recepción, columnas y puertas de vidrio. Coincide visualmente con el final del recorrido del archivo pabelloninvestigacion; nombre oficial del edificio pendiente.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "lectura",
+      "title": "Sala de lectura",
+      "text": "Mesas de lectura al final de un recorrido por el patio y la escalera exterior. El archivo la identifica como biblioteca; falta corroborar el rótulo oficial.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "salida-labs",
+      "title": "Salida al exterior",
+      "text": "Desde esta salida el video continúa por el exterior hasta una zona de comercio. No se identifican laboratorios interiores en esta toma.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "comercio",
+      "title": "Comercio junto al sendero",
+      "text": "Un comercio con toldo y cartel de menú. Su correspondencia con la cafetería fotografiada queda pendiente.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "cafeteria",
+      "title": "Cafetería",
+      "text": "Mesas rojas y mostrador bajo un toldo. No se ha identificado un horario de atención ni su conexión exacta con otros puntos.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "quiosco",
+      "title": "Quiosco exterior",
+      "text": "Un pequeño comercio con vitrinas. El archivo lo llama Wily, pero ese nombre no es legible en la imagen.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "exterior",
+      "title": "Corredor junto al jardín",
+      "text": "Un corredor cubierto junto a los jardines. Su ubicación dentro del conjunto todavía debe confirmarse.",
+      "hours": "No se identificó horario de atención."
+    },
+    {
+      "scene": "plano",
+      "title": "Plano del segundo piso",
+      "text": "Fotografía de un plano real. Sirve de referencia documental; el minimapa de la aplicación es esquemático y no está a escala.",
+      "hours": "No se identificó horario de atención."
+    }
+  ]
+}

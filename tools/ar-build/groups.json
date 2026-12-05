@@ -1,0 +1,7 @@
+[
+  {"id":"campus","title":"Campus y bienvenida","color":"#91e2cc","cover":"fachada","scenes":["jardines","fachada","acceso","vestibulo","exterior","plano"]},
+  {"id":"computo","title":"Salas de cómputo","color":"#f1b9ce","cover":"sala3","scenes":["sala3","sala2","sala5","computo-pasillo"]},
+  {"id":"ciencias","title":"Ciencias e investigación","color":"#a8c9ff","cover":"fotometria","scenes":["fotometria","estadistica","astronomia","recepcion","lectura"]},
+  {"id":"servicios","title":"Servicios y gestión","color":"#ffd38c","cover":"decanato","scenes":["decanato","departamentos","sala-vidrio","comercio","cafeteria","quiosco"]},
+  {"id":"recorridos","title":"Pasillos y recorridos","color":"#cab4ff","cover":"terraza","scenes":["entrada","escalera","subida","terraza","ala-exterior","ala-interior","salida-labs"]}
+]

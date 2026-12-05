@@ -1,0 +1,2483 @@
+[
+  {
+    "id": "r00",
+    "file": "20261130_145950.mp4",
+    "bytes": 625973951,
+    "sha256": "fbf2601dc224f4aba7c08503c450d12ba7ca81d75a12b125e86a35b41bb691f8",
+    "duration": 290.140979,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "2570625/85897",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 26112688,
+        "duration": "290.140978",
+        "bit_rate": "17000786",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "8683",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:04:40.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 10824,
+        "start_time": "0.225500",
+        "duration_ts": 13915943,
+        "duration": "289.915479",
+        "bit_rate": "256005",
+        "nb_frames": "13590",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:04:40.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r00_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r00_01.jpg",
+        "time": 26.38
+      },
+      {
+        "path": "analysis/frames/r00_02.jpg",
+        "time": 52.75
+      },
+      {
+        "path": "analysis/frames/r00_03.jpg",
+        "time": 79.13
+      },
+      {
+        "path": "analysis/frames/r00_04.jpg",
+        "time": 105.51
+      },
+      {
+        "path": "analysis/frames/r00_05.jpg",
+        "time": 131.88
+      },
+      {
+        "path": "analysis/frames/r00_06.jpg",
+        "time": 158.26
+      },
+      {
+        "path": "analysis/frames/r00_07.jpg",
+        "time": 184.64
+      },
+      {
+        "path": "analysis/frames/r00_08.jpg",
+        "time": 211.01
+      },
+      {
+        "path": "analysis/frames/r00_09.jpg",
+        "time": 237.39
+      },
+      {
+        "path": "analysis/frames/r00_10.jpg",
+        "time": 263.76
+      },
+      {
+        "path": "analysis/frames/r00_11.jpg",
+        "time": 289.84
+      }
+    ]
+  },
+  {
+    "id": "r01",
+    "file": "20261130_150521.mp4",
+    "bytes": 309483040,
+    "sha256": "84cd6a2b57df7782ee1e3b71a881e1fb6df631972756bd9f37c8a85d0aed7f30",
+    "duration": 143.416389,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "15487200/516299",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 12907475,
+        "duration": "143.416389",
+        "bit_rate": "17004376",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "4302",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:07:45.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 7022,
+        "start_time": "0.146292",
+        "duration_ts": 6876053,
+        "duration": "143.251104",
+        "bit_rate": "256007",
+        "nb_frames": "6715",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:07:45.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r01_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r01_01.jpg",
+        "time": 13.04
+      },
+      {
+        "path": "analysis/frames/r01_02.jpg",
+        "time": 26.08
+      },
+      {
+        "path": "analysis/frames/r01_03.jpg",
+        "time": 39.11
+      },
+      {
+        "path": "analysis/frames/r01_04.jpg",
+        "time": 52.15
+      },
+      {
+        "path": "analysis/frames/r01_05.jpg",
+        "time": 65.19
+      },
+      {
+        "path": "analysis/frames/r01_06.jpg",
+        "time": 78.23
+      },
+      {
+        "path": "analysis/frames/r01_07.jpg",
+        "time": 91.26
+      },
+      {
+        "path": "analysis/frames/r01_08.jpg",
+        "time": 104.3
+      },
+      {
+        "path": "analysis/frames/r01_09.jpg",
+        "time": 117.34
+      },
+      {
+        "path": "analysis/frames/r01_10.jpg",
+        "time": 130.38
+      },
+      {
+        "path": "analysis/frames/r01_11.jpg",
+        "time": 143.12
+      }
+    ]
+  },
+  {
+    "id": "r02",
+    "file": "20261130_150747.mp4",
+    "bytes": 77820203,
+    "sha256": "15045439d005e8f7f55fcc1e9568514dc71069fd5dd3f0a15fe80162174136ce",
+    "duration": 36.032811,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "2070000/68999",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 3242953,
+        "duration": "36.032811",
+        "bit_rate": "17019140",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1081",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:08:24.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 6859,
+        "start_time": "0.142896",
+        "duration_ts": 1721317,
+        "duration": "35.860771",
+        "bit_rate": "256014",
+        "nb_frames": "1681",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:08:24.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r02_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r02_01.jpg",
+        "time": 3.28
+      },
+      {
+        "path": "analysis/frames/r02_02.jpg",
+        "time": 6.55
+      },
+      {
+        "path": "analysis/frames/r02_03.jpg",
+        "time": 9.83
+      },
+      {
+        "path": "analysis/frames/r02_04.jpg",
+        "time": 13.1
+      },
+      {
+        "path": "analysis/frames/r02_05.jpg",
+        "time": 16.38
+      },
+      {
+        "path": "analysis/frames/r02_06.jpg",
+        "time": 19.65
+      },
+      {
+        "path": "analysis/frames/r02_07.jpg",
+        "time": 22.93
+      },
+      {
+        "path": "analysis/frames/r02_08.jpg",
+        "time": 26.21
+      },
+      {
+        "path": "analysis/frames/r02_09.jpg",
+        "time": 29.48
+      },
+      {
+        "path": "analysis/frames/r02_10.jpg",
+        "time": 32.76
+      },
+      {
+        "path": "analysis/frames/r02_11.jpg",
+        "time": 35.73
+      }
+    ]
+  },
+  {
+    "id": "r03",
+    "file": "20261130_151220.mp4",
+    "bytes": 235052765,
+    "sha256": "77fdb1b96edf7e398c53dce8ab4f954ca68747f90301d59574c8e4d6d39c488b",
+    "duration": 108.907125,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "1467450/49007",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 9801400,
+        "duration": "108.904444",
+        "bit_rate": "17007809",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "3261",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:14:09.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 7272,
+        "start_time": "0.151500",
+        "duration_ts": 5220270,
+        "duration": "108.755625",
+        "bit_rate": "256008",
+        "nb_frames": "5098",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:14:09.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r03_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r03_01.jpg",
+        "time": 9.9
+      },
+      {
+        "path": "analysis/frames/r03_02.jpg",
+        "time": 19.8
+      },
+      {
+        "path": "analysis/frames/r03_03.jpg",
+        "time": 29.7
+      },
+      {
+        "path": "analysis/frames/r03_04.jpg",
+        "time": 39.6
+      },
+      {
+        "path": "analysis/frames/r03_05.jpg",
+        "time": 49.5
+      },
+      {
+        "path": "analysis/frames/r03_06.jpg",
+        "time": 59.4
+      },
+      {
+        "path": "analysis/frames/r03_07.jpg",
+        "time": 69.3
+      },
+      {
+        "path": "analysis/frames/r03_08.jpg",
+        "time": 79.21
+      },
+      {
+        "path": "analysis/frames/r03_09.jpg",
+        "time": 89.11
+      },
+      {
+        "path": "analysis/frames/r03_10.jpg",
+        "time": 99.01
+      },
+      {
+        "path": "analysis/frames/r03_11.jpg",
+        "time": 108.61
+      }
+    ]
+  },
+  {
+    "id": "r04",
+    "file": "20261130_151444.jpg",
+    "bytes": 1862726,
+    "sha256": "461b1ab4bdf7da104572337b2c7c825477191317a47440991b9e07844510e6a8",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r05",
+    "file": "20261130_151454.jpg",
+    "bytes": 2183413,
+    "sha256": "8f8db58e4036263f422ca2b9a388cceef96841c7acdddc02829aad8b12a29ea1",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r06",
+    "file": "20261130_152812.jpg",
+    "bytes": 1485683,
+    "sha256": "4309862d12764be73c3d5d50796e210a2f2fee2cfbbb61fef7412473a5befb0e",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r07",
+    "file": "20261130_152815.jpg",
+    "bytes": 949486,
+    "sha256": "3eb916ec39db4df31ee6124aba029dbd1b2ade2ee3bacd4bffd7df9a13ac920c",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r08",
+    "file": "3erpisoPasilloDer.mp4",
+    "bytes": 162911100,
+    "sha256": "bf088dd33ba367eecef751eb94ceaf06ba6837b12b92c551ab524825acc297fa",
+    "duration": 91.066667,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "20475/683",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1398784,
+        "duration": "91.066667",
+        "bit_rate": "14047413",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2730",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "eng",
+          "handler_name": "VideoHandle",
+          "encoder": "Lavc63.1.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 7992,
+        "start_time": "0.166500",
+        "duration_ts": 4362172,
+        "duration": "90.878583",
+        "bit_rate": "256017",
+        "nb_frames": "4260",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r08_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r08_01.jpg",
+        "time": 8.28
+      },
+      {
+        "path": "analysis/frames/r08_02.jpg",
+        "time": 16.56
+      },
+      {
+        "path": "analysis/frames/r08_03.jpg",
+        "time": 24.84
+      },
+      {
+        "path": "analysis/frames/r08_04.jpg",
+        "time": 33.12
+      },
+      {
+        "path": "analysis/frames/r08_05.jpg",
+        "time": 41.39
+      },
+      {
+        "path": "analysis/frames/r08_06.jpg",
+        "time": 49.67
+      },
+      {
+        "path": "analysis/frames/r08_07.jpg",
+        "time": 57.95
+      },
+      {
+        "path": "analysis/frames/r08_08.jpg",
+        "time": 66.23
+      },
+      {
+        "path": "analysis/frames/r08_09.jpg",
+        "time": 74.51
+      },
+      {
+        "path": "analysis/frames/r08_10.jpg",
+        "time": 82.79
+      },
+      {
+        "path": "analysis/frames/r08_11.jpg",
+        "time": 90.77
+      }
+    ]
+  },
+  {
+    "id": "r09",
+    "file": "3erpisoPasilloIzq.mp4",
+    "bytes": 154570822,
+    "sha256": "4595fa5e4ba7803ebb2679aae324f5a17f2e7fde0b65858c6780b5fff53b2ed5",
+    "duration": 71.664633,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30000/1001",
+        "avg_frame_rate": "64320000/2149939",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 6449817,
+        "duration": "71.664633",
+        "bit_rate": "16996292",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2144",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T15:48:42.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 8554,
+        "start_time": "0.178208",
+        "duration_ts": 3430346,
+        "duration": "71.465542",
+        "bit_rate": "256009",
+        "nb_frames": "3350",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T15:48:42.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r09_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r09_01.jpg",
+        "time": 6.51
+      },
+      {
+        "path": "analysis/frames/r09_02.jpg",
+        "time": 13.03
+      },
+      {
+        "path": "analysis/frames/r09_03.jpg",
+        "time": 19.54
+      },
+      {
+        "path": "analysis/frames/r09_04.jpg",
+        "time": 26.06
+      },
+      {
+        "path": "analysis/frames/r09_05.jpg",
+        "time": 32.57
+      },
+      {
+        "path": "analysis/frames/r09_06.jpg",
+        "time": 39.09
+      },
+      {
+        "path": "analysis/frames/r09_07.jpg",
+        "time": 45.6
+      },
+      {
+        "path": "analysis/frames/r09_08.jpg",
+        "time": 52.12
+      },
+      {
+        "path": "analysis/frames/r09_09.jpg",
+        "time": 58.63
+      },
+      {
+        "path": "analysis/frames/r09_10.jpg",
+        "time": 65.15
+      },
+      {
+        "path": "analysis/frames/r09_11.jpg",
+        "time": 71.36
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "file": "acecom (2).jpg",
+    "bytes": 1843873,
+    "sha256": "e5f7f5d7c5aafc78c32920d1f9842990d46e01ab87d2a80909469907f458cf07",
+    "size": [
+      1884,
+      4080
+    ]
+  },
+  {
+    "id": "r11",
+    "file": "acecom (3).jpg",
+    "bytes": 1908498,
+    "sha256": "93fc4bb089eff03f03b4f0b75f0d100f3ed36331980b68ce831c21ca08286daf",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r12",
+    "file": "acecom.jpg",
+    "bytes": 1751131,
+    "sha256": "88c11d833c43e41d2b3aa570fda79b905c06d7ae773ad97e44c8036b2ba1cf03",
+    "size": [
+      1884,
+      4080
+    ]
+  },
+  {
+    "id": "r13",
+    "file": "Baño.jpg",
+    "bytes": 1437843,
+    "sha256": "da68e6522e5032acc208fcacd3151cfc98d1ba2e6705904116a75ef8826bfd59",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r14",
+    "file": "Baño2.jpg",
+    "bytes": 1542075,
+    "sha256": "4fa21519fa19f7cb149f43708ba13ae2e36e9850391163fde94750b681e48f54",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r15",
+    "file": "biblioteca.mp4",
+    "bytes": 239927287,
+    "sha256": "bdd26e901f83e83804fbdf71a983304b28df41005a5385abeac42f1b202a8908",
+    "duration": 111.088278,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "60030000/1999589",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 9997945,
+        "duration": "111.088278",
+        "bit_rate": "17019539",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "3335",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:35:51.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 6667,
+        "start_time": "0.138896",
+        "duration_ts": 5323693,
+        "duration": "110.910271",
+        "bit_rate": "256005",
+        "nb_frames": "5199",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:35:51.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r15_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r15_01.jpg",
+        "time": 10.1
+      },
+      {
+        "path": "analysis/frames/r15_02.jpg",
+        "time": 20.2
+      },
+      {
+        "path": "analysis/frames/r15_03.jpg",
+        "time": 30.3
+      },
+      {
+        "path": "analysis/frames/r15_04.jpg",
+        "time": 40.4
+      },
+      {
+        "path": "analysis/frames/r15_05.jpg",
+        "time": 50.49
+      },
+      {
+        "path": "analysis/frames/r15_06.jpg",
+        "time": 60.59
+      },
+      {
+        "path": "analysis/frames/r15_07.jpg",
+        "time": 70.69
+      },
+      {
+        "path": "analysis/frames/r15_08.jpg",
+        "time": 80.79
+      },
+      {
+        "path": "analysis/frames/r15_09.jpg",
+        "time": 90.89
+      },
+      {
+        "path": "analysis/frames/r15_10.jpg",
+        "time": 100.99
+      },
+      {
+        "path": "analysis/frames/r15_11.jpg",
+        "time": 110.79
+      }
+    ]
+  },
+  {
+    "id": "r16",
+    "file": "Cafetería.jpg",
+    "bytes": 1612657,
+    "sha256": "da2f815446d7165746f6d9bcb387a6540e49fdbaf2b415593601b0df5a037375",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r17",
+    "file": "entradafacultad.mp4",
+    "bytes": 35754895,
+    "sha256": "52c57fc8cc92b97a56185ac50b2020b8a55a1edd6b860e6b42ee471576c3fbd4",
+    "duration": 16.491211,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "120/1",
+        "avg_frame_rate": "43830000/1484209",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1484209,
+        "duration": "16.491211",
+        "bit_rate": "17087142",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "487",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:27:53.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 4723,
+        "start_time": "0.098396",
+        "duration_ts": 785396,
+        "duration": "16.362417",
+        "bit_rate": "256021",
+        "nb_frames": "767",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:27:53.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r17_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r17_01.jpg",
+        "time": 1.5
+      },
+      {
+        "path": "analysis/frames/r17_02.jpg",
+        "time": 3.0
+      },
+      {
+        "path": "analysis/frames/r17_03.jpg",
+        "time": 4.5
+      },
+      {
+        "path": "analysis/frames/r17_04.jpg",
+        "time": 6.0
+      },
+      {
+        "path": "analysis/frames/r17_05.jpg",
+        "time": 7.5
+      },
+      {
+        "path": "analysis/frames/r17_06.jpg",
+        "time": 9.0
+      },
+      {
+        "path": "analysis/frames/r17_07.jpg",
+        "time": 10.49
+      },
+      {
+        "path": "analysis/frames/r17_08.jpg",
+        "time": 11.99
+      },
+      {
+        "path": "analysis/frames/r17_09.jpg",
+        "time": 13.49
+      },
+      {
+        "path": "analysis/frames/r17_10.jpg",
+        "time": 14.99
+      },
+      {
+        "path": "analysis/frames/r17_11.jpg",
+        "time": 16.19
+      }
+    ]
+  },
+  {
+    "id": "r18",
+    "file": "EscalerasPiso2Der.mp4",
+    "bytes": 84775457,
+    "sha256": "6f13be8b7de608bcbd06e9a236ef79fa9c561047230ea0fbc8bc6a9faf75fc0d",
+    "duration": 39.2525,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "10548000/353221",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 3532210,
+        "duration": "39.246778",
+        "bit_rate": "17022114",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1172",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T18:29:09.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        },
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:            0           0  1073741824\n",
+            "rotation": -90
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 10229,
+        "start_time": "0.213104",
+        "duration_ts": 1873891,
+        "duration": "39.039396",
+        "bit_rate": "256019",
+        "nb_frames": "1830",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T18:29:09.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r18_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r18_01.jpg",
+        "time": 3.57
+      },
+      {
+        "path": "analysis/frames/r18_02.jpg",
+        "time": 7.14
+      },
+      {
+        "path": "analysis/frames/r18_03.jpg",
+        "time": 10.71
+      },
+      {
+        "path": "analysis/frames/r18_04.jpg",
+        "time": 14.27
+      },
+      {
+        "path": "analysis/frames/r18_05.jpg",
+        "time": 17.84
+      },
+      {
+        "path": "analysis/frames/r18_06.jpg",
+        "time": 21.41
+      },
+      {
+        "path": "analysis/frames/r18_07.jpg",
+        "time": 24.98
+      },
+      {
+        "path": "analysis/frames/r18_08.jpg",
+        "time": 28.55
+      },
+      {
+        "path": "analysis/frames/r18_09.jpg",
+        "time": 32.12
+      },
+      {
+        "path": "analysis/frames/r18_10.jpg",
+        "time": 35.68
+      },
+      {
+        "path": "analysis/frames/r18_11.jpg",
+        "time": 38.95
+      }
+    ]
+  },
+  {
+    "id": "r19",
+    "file": "Estadística (2).jpg",
+    "bytes": 1921146,
+    "sha256": "586031854465df779ae9ca1112d5da0ccb132ef4c63b9dc5bd3d7fe4c301cde6",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r20",
+    "file": "Estadística (3).jpg",
+    "bytes": 1789948,
+    "sha256": "28109ba3c23693d23c65ede562d98c664b6309bc2a51340b9a363068d13cd009",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r21",
+    "file": "Estadística (4).jpg",
+    "bytes": 1884662,
+    "sha256": "ab4472e6e802f47cbaba95ed1946932102757a041b80bad500d24d0d6efda678",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r22",
+    "file": "Estadística (5).jpg",
+    "bytes": 2116689,
+    "sha256": "98b131380f5a4631897c23bbe5f870f2b8b98066170f7efd5a7ba9a8db267cd4",
+    "size": [
+      1884,
+      4080
+    ]
+  },
+  {
+    "id": "r23",
+    "file": "Estadística.jpg",
+    "bytes": 2381914,
+    "sha256": "639ac4fe84617fc001d08ba348e322c6eafeb68591d114b0cf84f8bdf571e379",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r24",
+    "file": "exterior.jpg",
+    "bytes": 1095863,
+    "sha256": "b132e2c57cc5c4f34ff5f385ee97b217889fb22c7e0f13ce13bd0acac5099dbe",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r25",
+    "file": "fachada (2).jpg",
+    "bytes": 879814,
+    "sha256": "adc42d8c4cdceba94829d592ebf50497905e75334a3db1315edb479ecd377ce5",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r26",
+    "file": "fachada (3).jpg",
+    "bytes": 969172,
+    "sha256": "ff689a8e96ef2b8b1ba222a4930afe40df2bbac44265eb9bd759bd023af4c59e",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r27",
+    "file": "fachada (4).jpg",
+    "bytes": 945465,
+    "sha256": "e748db5bf29795bae7dae64047d90770be562313244115c1babb958c2901a733",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r28",
+    "file": "fachada (5).jpg",
+    "bytes": 1004293,
+    "sha256": "94d177a39e84a3b9f0ae842720ca4adf6483fa3ee8770ade608e47fc9dc057a7",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r29",
+    "file": "fachada.jpg",
+    "bytes": 980398,
+    "sha256": "bea1ff110a7fa51b772a8aa2e04fd832d75c276147bc11704ea0675fdbe5f4c9",
+    "size": [
+      2560,
+      1184
+    ]
+  },
+  {
+    "id": "r30",
+    "file": "fachada.mp4",
+    "bytes": 42775841,
+    "sha256": "72bad4bb888fb47c055af0aae9dae63e3b8243771474bd6ac87eea87f07379a7",
+    "duration": 19.8678,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "2980000/99339",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1788102,
+        "duration": "19.867800",
+        "bit_rate": "16966246",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "596",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:29:27.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 7478,
+        "start_time": "0.155792",
+        "duration_ts": 945137,
+        "duration": "19.690354",
+        "bit_rate": "256030",
+        "nb_frames": "923",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:29:27.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r30_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r30_01.jpg",
+        "time": 1.81
+      },
+      {
+        "path": "analysis/frames/r30_02.jpg",
+        "time": 3.61
+      },
+      {
+        "path": "analysis/frames/r30_03.jpg",
+        "time": 5.42
+      },
+      {
+        "path": "analysis/frames/r30_04.jpg",
+        "time": 7.22
+      },
+      {
+        "path": "analysis/frames/r30_05.jpg",
+        "time": 9.03
+      },
+      {
+        "path": "analysis/frames/r30_06.jpg",
+        "time": 10.84
+      },
+      {
+        "path": "analysis/frames/r30_07.jpg",
+        "time": 12.64
+      },
+      {
+        "path": "analysis/frames/r30_08.jpg",
+        "time": 14.45
+      },
+      {
+        "path": "analysis/frames/r30_09.jpg",
+        "time": 16.26
+      },
+      {
+        "path": "analysis/frames/r30_10.jpg",
+        "time": 18.06
+      },
+      {
+        "path": "analysis/frames/r30_11.jpg",
+        "time": 19.57
+      }
+    ]
+  },
+  {
+    "id": "r31",
+    "file": "laboratorios.mp4",
+    "bytes": 480209770,
+    "sha256": "a4097739ec8aae1f91e5678fcd120d782a98b0c109cc273bee1fcc3c621a9aa6",
+    "duration": 222.572422,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "300465000/10015759",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 20031518,
+        "duration": "222.572422",
+        "bit_rate": "17001261",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "6677",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:21:37.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 5141,
+        "start_time": "0.107104",
+        "duration_ts": 10677081,
+        "duration": "222.439188",
+        "bit_rate": "256007",
+        "nb_frames": "10427",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:21:37.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r31_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r31_01.jpg",
+        "time": 20.23
+      },
+      {
+        "path": "analysis/frames/r31_02.jpg",
+        "time": 40.47
+      },
+      {
+        "path": "analysis/frames/r31_03.jpg",
+        "time": 60.7
+      },
+      {
+        "path": "analysis/frames/r31_04.jpg",
+        "time": 80.94
+      },
+      {
+        "path": "analysis/frames/r31_05.jpg",
+        "time": 101.17
+      },
+      {
+        "path": "analysis/frames/r31_06.jpg",
+        "time": 121.4
+      },
+      {
+        "path": "analysis/frames/r31_07.jpg",
+        "time": 141.64
+      },
+      {
+        "path": "analysis/frames/r31_08.jpg",
+        "time": 161.87
+      },
+      {
+        "path": "analysis/frames/r31_09.jpg",
+        "time": 182.1
+      },
+      {
+        "path": "analysis/frames/r31_10.jpg",
+        "time": 202.34
+      },
+      {
+        "path": "analysis/frames/r31_11.jpg",
+        "time": 222.27
+      }
+    ]
+  },
+  {
+    "id": "r32",
+    "file": "pabelloninvestigacion.mp4",
+    "bytes": 148148698,
+    "sha256": "b2052b81763624f784c255667f94b9e94741837f39fbda83eb753a952bd4f19b",
+    "duration": 68.636344,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "45000/1499",
+        "avg_frame_rate": "185400000/6177271",
+        "time_base": "1/90000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 6177271,
+        "duration": "68.636344",
+        "bit_rate": "17009166",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2060",
+        "extradata_size": 35,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:33:44.000000Z",
+          "language": "eng",
+          "handler_name": "VideoHandle"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 6725,
+        "start_time": "0.140104",
+        "duration_ts": 3286989,
+        "duration": "68.478938",
+        "bit_rate": "256004",
+        "nb_frames": "3210",
+        "extradata_size": 2,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "creation_time": "2026-11-30T20:33:44.000000Z",
+          "language": "eng",
+          "handler_name": "SoundHandle"
+        }
+      }
+    ],
+    "frames": [
+      {
+        "path": "analysis/frames/r32_00.jpg",
+        "time": 0.25
+      },
+      {
+        "path": "analysis/frames/r32_01.jpg",
+        "time": 6.24
+      },
+      {
+        "path": "analysis/frames/r32_02.jpg",
+        "time": 12.48
+      },
+      {
+        "path": "analysis/frames/r32_03.jpg",
+        "time": 18.72
+      },
+      {
+        "path": "analysis/frames/r32_04.jpg",
+        "time": 24.96
+      },
+      {
+        "path": "analysis/frames/r32_05.jpg",
+        "time": 31.2
+      },
+      {
+        "path": "analysis/frames/r32_06.jpg",
+        "time": 37.44
+      },
+      {
+        "path": "analysis/frames/r32_07.jpg",
+        "time": 43.68
+      },
+      {
+        "path": "analysis/frames/r32_08.jpg",
+        "time": 49.92
+      },
+      {
+        "path": "analysis/frames/r32_09.jpg",
+        "time": 56.16
+      },
+      {
+        "path": "analysis/frames/r32_10.jpg",
+        "time": 62.4
+      },
+      {
+        "path": "analysis/frames/r32_11.jpg",
+        "time": 68.34
+      }
+    ]
+  },
+  {
+    "id": "r33",
+    "file": "pasillopabellonr3.jpg",
+    "bytes": 2589456,
+    "sha256": "af46667653c26681e46d948fb13e04b469ac0056f41ee9fdb7e3a9c8017c569e",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r34",
+    "file": "PasilloPiso2.jpg",
+    "bytes": 2513468,
+    "sha256": "0fda6dfc1a98f1a8b13ac88036f147ac773b62c60cf555e63b5e59a2c297a8dd",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r35",
+    "file": "Sala2.jpg",
+    "bytes": 1746318,
+    "sha256": "4546ef4bdb1c114ae3202ed71435ea2e82f854158ece39ad13ffc0eb3459a3e4",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r36",
+    "file": "Sala2Exterior.jpg",
+    "bytes": 1740637,
+    "sha256": "56751e310363c16930d8502732e7afac54ee5f3886a6e2ee9eb4ced8d6982a78",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r37",
+    "file": "Sala2Puerta.jpg",
+    "bytes": 1754742,
+    "sha256": "3b430e3a721f469fd80dee80f3a9d5bd5836137efc6c44bf80e573172a6e7be2",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r38",
+    "file": "Sala3.jpg",
+    "bytes": 1681653,
+    "sha256": "183adc1d753f9c8cab768aa465798e9bf6746bc83fed435ba6fcf291d84ede50",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r39",
+    "file": "Sala3_2.jpg",
+    "bytes": 1733717,
+    "sha256": "ee01a729c79d7b65310c0fd3a0961989348d47e8c2332b079a9e0ad575c2994b",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r40",
+    "file": "Sala3horario.jpg",
+    "bytes": 1758893,
+    "sha256": "74be853ac0766de9ac72ca225a665e2b2f9054b6948e9f035d694a9243275026",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r41",
+    "file": "Sala5 (2).jpg",
+    "bytes": 2612220,
+    "sha256": "f26773c567a61682b7f96edc0651b584fa41078d5bcb2d81aa5e612920f0c56a",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r42",
+    "file": "Sala5.jpg",
+    "bytes": 1822926,
+    "sha256": "0956208447a74cd37f24e0628021d46916a020e58762c52d1e6c03c48616f87e",
+    "size": [
+      4080,
+      1884
+    ]
+  },
+  {
+    "id": "r43",
+    "file": "Wily.jpg",
+    "bytes": 2591737,
+    "sha256": "9d0748fd7dc1fcfc9ccd4c793a9db688ff939d4c1e58f48b231e86e90cde93e1",
+    "size": [
+      1884,
+      4080
+    ]
+  },
+  {
+    "id": "r44",
+    "file": "Wily2.jpg",
+    "bytes": 2498767,
+    "sha256": "d593b4239b8c403167a2ade1f91c1e27e8de11e3b99411b0e5e28f42dc4bf6e8",
+    "size": [
+      1884,
+      4080
+    ]
+  },
+  {
+    "id": "r45",
+    "file": "Wily3.jpg",
+    "bytes": 3025330,
+    "sha256": "6b727f47f3973fda9e0c37ee1b1d49007d585c689acc8f4b757d1eb495515289",
+    "size": [
+      1884,
+      4080
+    ]
+  }
+]

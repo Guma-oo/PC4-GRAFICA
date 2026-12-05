@@ -1,0 +1,13 @@
+{
+  "name": "fc-explorer-ar-build",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "mind-ar": "1.2.5",
+    "three": "0.160.0",
+    "@napi-rs/canvas": "0.1.80",
+    "qrcode": "1.5.4",
+    "jsqr": "1.4.0",
+    "esbuild": "0.25.12"
+  }
+}

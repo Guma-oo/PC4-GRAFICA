@@ -1,0 +1,6 @@
+Horario Sala 2 - periodo 2026-2
+Fuente: HORARIO 2026-2.xlsx, hoja Hoja1, aportado por el usuario.
+Cada sesion en horario.json conserva las celdas de curso, codigo, horario, aula y docente.
+Modelo generado con tools/generate_room_model.py siguiendo el panel de Sala3_UNI_WebXR.zip.
+No se infiere tipo de clase cuando el Excel no lo indica. Las sesiones con aula y Zoom se conservan con una nota.
+Ante diferencias con las fotografias, prevalece el Excel para estas dos salas. Vigencia externa no verificada.

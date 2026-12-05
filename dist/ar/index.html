@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2d"><title>FC Explorer AR · Quark</title><link rel="stylesheet" href="mobile.css"><script defer src="mobile.bundle.js"></script></head>
+<body>
+  <div id="ar-view" aria-hidden="true"></div>
+  <header><div class="brand">FC Explorer</div><span id="tracking" role="status">Listo</span></header>
+  <main id="home"><img src="../assets/quark.svg" alt="Quark"><h1>Escanea tu QR</h1><p>Enfoca la tarjeta completa.</p></main>
+  <section id="preview-picker" hidden><label for="preview-group">Zona de consulta</label><select id="preview-group"></select></section>
+  <div id="bottom-ui"><section id="controls" hidden aria-label="Control de la ficha 3D"><label class="sr-only" for="place">Lugar</label><select id="place"></select><details id="more"><summary>Opciones</summary><button id="object-toggle" hidden>Ver ficha</button><details id="schedule" hidden><summary>Clases</summary><label for="schedule-session">Sesión</label><select id="schedule-session"></select><p id="schedule-info">Selecciona una clase. Vigencia por confirmar.</p></details><div class="pages"><button id="previous-page" aria-label="Página anterior">Anterior</button><span id="page-label">Ficha 3D</span><button id="next-page" aria-label="Página siguiente">Siguiente</button></div><div class="adjust"><button id="rotate">Girar vista</button><label for="size">Tamaño</label><input id="size" type="range" min="0.55" max="1.3" step="0.05" value="0.85"></div></details></section>
+  <footer><p id="status" role="status" aria-live="polite">Cargando…</p><small id="zone"></small><small id="decoded"></small><div class="actions"><button class="primary" id="start" disabled>Escanear</button><button id="preview" disabled>Sin cámara</button><button id="stop" hidden>Volver</button></div></footer></div>
+  <noscript>Activa JavaScript para usar MindAR.</noscript>
+</body></html>

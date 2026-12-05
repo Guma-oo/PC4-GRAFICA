@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.log
+node_modules/
+.build/
+android/build/
+android/signing/

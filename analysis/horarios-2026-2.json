@@ -1,0 +1,24 @@
+{
+  "archivo": "HORARIO 2026-2.xlsx",
+  "sha256": "f6dbb67e1629be5246071de3058093ad65999169d8b63f0c899ee7eff70651c2",
+  "periodo": "2026-2",
+  "notas": [
+    "Se resuelven las celdas combinadas desde su celda de origen.",
+    "No se infiere teoría/práctica/laboratorio cuando el Excel no lo indica.",
+    "Las fotos identifican las salas; ante diferencias, las nuevas sesiones proceden del Excel."
+  ],
+  "salas": [
+    {
+      "sala": 2,
+      "sesiones": 20,
+      "horas": 50.0,
+      "conflictos": []
+    },
+    {
+      "sala": 5,
+      "sesiones": 24,
+      "horas": 65.0,
+      "conflictos": []
+    }
+  ]
+}
